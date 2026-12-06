@@ -1,0 +1,26 @@
+Dec 05 18:22:16.794 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 05 18:22:16.794 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 54652.
+Dec 05 18:22:17.285 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 05 18:22:17.285 HYPERVISOR: exec_cmd: hypervisor working_dir D:\KDJK VPN\project-files\dynamips 
+Dec 05 18:22:17.285 GENERAL: working_dir=D:\KDJK VPN\project-files\dynamips
+Dec 05 18:22:17.287 HYPERVISOR: exec_cmd: ethsw create SW-LAN-RUMAH 
+Dec 05 18:22:19.330 HYPERVISOR: exec_cmd: nio create_udp udp-3ddfbdd6-3bc2-4e43-bbe2-d9ddb611c702 10010 127.0.0.1 10009 
+Dec 05 18:22:19.330 HYPERVISOR: exec_cmd: ethsw add_nio SW-LAN-RUMAH udp-3ddfbdd6-3bc2-4e43-bbe2-d9ddb611c702 
+Dec 05 18:22:19.362 HYPERVISOR: exec_cmd: ethsw set_access_port SW-LAN-RUMAH udp-3ddfbdd6-3bc2-4e43-bbe2-d9ddb611c702 1 
+Dec 05 18:22:19.401 HYPERVISOR: exec_cmd: nio create_udp udp-62ab0596-2cab-4d5f-b895-b4596c0bddaf 10013 127.0.0.1 10014 
+Dec 05 18:22:19.401 HYPERVISOR: exec_cmd: ethsw add_nio SW-LAN-RUMAH udp-62ab0596-2cab-4d5f-b895-b4596c0bddaf 
+Dec 05 18:22:19.426 HYPERVISOR: exec_cmd: ethsw set_access_port SW-LAN-RUMAH udp-62ab0596-2cab-4d5f-b895-b4596c0bddaf 1 
+Dec 05 18:22:19.473 HYPERVISOR: exec_cmd: nio create_udp udp-91aeea52-40fb-4133-bac7-1fb7b470b4ac 10015 127.0.0.1 10016 
+Dec 05 18:22:19.473 HYPERVISOR: exec_cmd: ethsw add_nio SW-LAN-RUMAH udp-91aeea52-40fb-4133-bac7-1fb7b470b4ac 
+Dec 05 18:22:19.489 HYPERVISOR: exec_cmd: ethsw set_access_port SW-LAN-RUMAH udp-91aeea52-40fb-4133-bac7-1fb7b470b4ac 1 
+Dec 05 18:22:19.536 HYPERVISOR: exec_cmd: nio create_udp udp-5d6b37e9-d43b-46dd-b21e-c044304ecff4 10017 127.0.0.1 10018 
+Dec 05 18:22:19.536 HYPERVISOR: exec_cmd: ethsw add_nio SW-LAN-RUMAH udp-5d6b37e9-d43b-46dd-b21e-c044304ecff4 
+Dec 05 18:22:19.552 HYPERVISOR: exec_cmd: ethsw set_access_port SW-LAN-RUMAH udp-5d6b37e9-d43b-46dd-b21e-c044304ecff4 1 
+Dec 05 18:22:19.600 HYPERVISOR: exec_cmd: nio create_udp udp-67f9237d-92a3-4dd9-bd86-42174e00f909 10019 127.0.0.1 10020 
+Dec 05 18:22:19.600 HYPERVISOR: exec_cmd: ethsw add_nio SW-LAN-RUMAH udp-67f9237d-92a3-4dd9-bd86-42174e00f909 
+Dec 05 18:22:19.616 HYPERVISOR: exec_cmd: ethsw set_access_port SW-LAN-RUMAH udp-67f9237d-92a3-4dd9-bd86-42174e00f909 1 
+Dec 05 18:22:19.666 HYPERVISOR: exec_cmd: nio create_udp udp-6ca62d25-836d-4fea-851b-3d721a283fe6 10021 127.0.0.1 10022 
+Dec 05 18:22:19.666 HYPERVISOR: exec_cmd: ethsw add_nio SW-LAN-RUMAH udp-6ca62d25-836d-4fea-851b-3d721a283fe6 
+Dec 05 18:22:19.714 HYPERVISOR: exec_cmd: ethsw set_access_port SW-LAN-RUMAH udp-6ca62d25-836d-4fea-851b-3d721a283fe6 1 
+Dec 05 18:43:54.579 HYPERVISOR: Stopped.
+Dec 05 18:43:54.761 GENERAL: reset done.

@@ -1,0 +1,61 @@
+Dec 05 18:22:16.015 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 05 18:22:16.015 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 54645.
+Dec 05 18:22:16.509 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 05 18:22:16.509 HYPERVISOR: exec_cmd: hypervisor working_dir D:\KDJK VPN\project-files\dynamips 
+Dec 05 18:22:16.509 GENERAL: working_dir=D:\KDJK VPN\project-files\dynamips
+Dec 05 18:22:16.509 HYPERVISOR: exec_cmd: hypervisor working_dir D:\KDJK VPN\project-files\dynamips\88d03942-025b-4ff0-9304-0bdf6637b0aa 
+Dec 05 18:22:16.509 GENERAL: working_dir=D:\KDJK VPN\project-files\dynamips\88d03942-025b-4ff0-9304-0bdf6637b0aa
+Dec 05 18:22:16.509 HYPERVISOR: exec_cmd: vm create R1-RUMAH 2 c7200 
+Dec 05 18:22:16.509 VM: VM R1-RUMAH created.
+Dec 05 18:22:16.509 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1-RUMAH 5015 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1-RUMAH 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm slot_add_binding R1-RUMAH 0 0 C7200-IO-FE 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm set_disk0 R1-RUMAH 0 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm set_exec_area R1-RUMAH 64 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm set_idle_pc R1-RUMAH 0x62cc930c 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm set_ios R1-RUMAH C:/Users/muham/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1-RUMAH ca02.66d4.0000 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm set_nvram R1-RUMAH 512 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm set_ram R1-RUMAH 512 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:22:16.514 HYPERVISOR: exec_cmd: vm slot_add_binding R1-RUMAH 1 0 PA-2FE-TX 
+Dec 05 18:22:18.854 HYPERVISOR: exec_cmd: nio create_udp udp-6b93475c-eb0c-441e-bd91-a5a7e4ebd14e 10004 127.0.0.1 10005 
+Dec 05 18:22:19.140 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1-RUMAH 0 0 udp-6b93475c-eb0c-441e-bd91-a5a7e4ebd14e 
+Dec 05 18:22:19.140 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:22:19.330 HYPERVISOR: exec_cmd: nio create_udp udp-d96ba0fc-dfac-4066-9228-671501077556 10011 127.0.0.1 10012 
+Dec 05 18:22:19.330 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1-RUMAH 1 0 udp-d96ba0fc-dfac-4066-9228-671501077556 
+Dec 05 18:22:19.330 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:22:24.121 HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+Dec 05 18:22:24.124 VM: VM Ghost created.
+Dec 05 18:22:24.127 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/muham/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Dec 05 18:22:24.129 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Dec 05 18:22:24.129 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost D:\KDJK VPN\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S5.image-512.ghost 
+Dec 05 18:22:24.131 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+Dec 05 18:22:24.131 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Dec 05 18:22:24.131 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Dec 05 18:22:24.131 HYPERVISOR: exec_cmd: vm start Ghost 
+Dec 05 18:22:24.679 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Dec 05 18:22:24.681 HYPERVISOR: exec_cmd: vm stop Ghost 
+Dec 05 18:22:26.986 VM: VM Ghost shutdown.
+Dec 05 18:22:26.988 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Dec 05 18:22:26.990 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Dec 05 18:22:26.990 VM: VM Ghost destroyed.
+Dec 05 18:22:26.999 HYPERVISOR: exec_cmd: vm set_ghost_status R1-RUMAH 2 
+Dec 05 18:22:26.999 HYPERVISOR: exec_cmd: vm set_ghost_file R1-RUMAH D:\KDJK VPN\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S5.image-512.ghost 
+Dec 05 18:22:27.001 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:22:27.003 HYPERVISOR: exec_cmd: vm set_config R1-RUMAH configs\i2_startup-config.cfg configs\i2_private-config.cfg 
+Dec 05 18:22:27.003 HYPERVISOR: exec_cmd: vm start R1-RUMAH 
+Dec 05 18:23:03.929 HYPERVISOR: exec_cmd: vm set_ghost_status R1-RUMAH 2 
+Dec 05 18:23:03.929 HYPERVISOR: exec_cmd: vm set_ghost_file R1-RUMAH D:\KDJK VPN\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S5.image-512.ghost 
+Dec 05 18:23:03.931 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:43:11.330 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:43:11.331 HYPERVISOR: exec_cmd: vm stop R1-RUMAH 
+Dec 05 18:43:23.684 VM: VM R1-RUMAH shutdown.
+Dec 05 18:43:23.686 HYPERVISOR: exec_cmd: vm extract_config R1-RUMAH 
+Dec 05 18:43:43.364 HYPERVISOR: exec_cmd: vm get_status R1-RUMAH 
+Dec 05 18:43:43.366 HYPERVISOR: exec_cmd: vm extract_config R1-RUMAH 
+Dec 05 18:43:54.627 HYPERVISOR: Stopped.
+Dec 05 18:43:54.628 VM: VM R1-RUMAH destroyed.
+Dec 05 18:43:54.631 GENERAL: reset done.

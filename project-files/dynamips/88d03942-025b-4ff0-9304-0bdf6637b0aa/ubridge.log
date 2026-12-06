@@ -1,0 +1,13 @@
+uBridge version 0.9.16 running with Npcap version 1.90, based on libpcap version 1.10.7 (64-bit time_t)
+Hypervisor TCP control server started (IP 127.0.0.1 port 54672).
+UDP tunnel connecting from local port 10005 to IPv4 addresss 127.0.0.1 on port 10004
+UDP tunnel connecting from local port 10003 to IPv4 addresss 192.168.20.3 on port 20001
+Source NIO listener thread for DYNAMIPS-10004-10005 has started
+Destination NIO listener thread for DYNAMIPS-10004-10005 has started
+UDP tunnel connecting from local port 10012 to IPv4 addresss 127.0.0.1 on port 10011
+UDP tunnel connecting from local port 10009 to IPv4 addresss 127.0.0.1 on port 10010
+Source NIO listener thread for DYNAMIPS-10011-10012 has started
+Destination NIO listener thread for DYNAMIPS-10011-10012 has started
+Hypervisor: closing control sockets.
+Hypervisor: closing remote client connections.
+Hypervisor: stopped.
